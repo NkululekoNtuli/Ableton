@@ -4,3 +4,41 @@ body {
 }
 
 
+nav {
+    display: flex;
+    padding: 5px;
+}
+
+.icon {
+    width: fit-content;
+}
+
+.tabs {
+    /* width: fit-content; */
+    display: inline-block;
+}
+
+ul {
+    list-style: none;
+    padding-bottom: 6px;
+    margin-top: 0px;
+    word-spacing: 10px;
+
+
+    li {
+        display: inline;
+    }
+}
+
+.tab-spacing {
+    margin-left: 600px;
+}
+
+.tabs-right {
+    /* display: flex; */
+    justify-content: right;
+}
+
+.img-2 {
+    transform: rotate(90deg);
+}
